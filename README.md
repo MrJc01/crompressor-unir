@@ -68,10 +68,9 @@ O descompactador lê a assinatura de cabeçalho do bloco e delega a reconstruç�
 ```mermaid
 flowchart TD
     Start([Início: Ler Chunk Comprimido]) --> ID{Verificar AssemblerID}
-    
-    ID -- 0x01 (Direct) --> Direct[Buscar Vetor[Index1] no cérebro]
-    ID -- 0x02 (XOR) --> XOR[Buscar Vetor[Index1] e Vetor[Index2] <br>e computar Vetor[Index1] ^ Vetor[Index2]]
-    ID -- 0xFF (Raw) --> Raw[Ler Bytes Brutos diretos do arquivo]
+    ID -- 0x01 (Direct) --> Direct["Buscar Vetor[Index1] no cérebro"]
+    ID -- 0x02 (XOR) --> XOR["Buscar Vetor[Index1] e Vetor[Index2] <br>e computar Vetor[Index1] ^ Vetor[Index2]"]
+    ID -- 0xFF (Raw) --> Raw["Ler Bytes Brutos diretos do arquivo"]
     
     Direct --> Write[Gravar Bloco no Buffer de Saída]
     XOR --> Write
