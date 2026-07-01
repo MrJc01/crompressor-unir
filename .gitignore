@@ -1,0 +1,22 @@
+# Binários compilados
+crompressor-unir
+crompressor-unir.exe
+bin/
+
+# Arquivos de teste gerados localmente
+test_run/brain.cromdb
+test_run/compressed.crom
+test_run/restored.bin
+test_run/train_data/
+test_run/input/
+__pycache__/
+
+# Ferramentas e IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Arquivos de log e SO
+*.log
+.DS_Store
